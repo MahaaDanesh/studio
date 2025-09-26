@@ -31,7 +31,7 @@ export function VoiceInteraction() {
         voiceModeEnabled: true,
       });
 
-      if (result.shouldMask) {
+      if (result.shouldMask && result.maskedInput) {
         toast({
           title: 'Masked Input Active',
           description: `Playing tones: ${result.maskedInput}`,
