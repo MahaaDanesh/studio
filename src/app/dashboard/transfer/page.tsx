@@ -41,7 +41,11 @@ export default function TransferPage() {
         setIsProcessing(true);
         try {
             const result = await maskSensitiveInput({ sensitiveInput: '1234', isPublicPlace: true, voiceModeEnabled: true });
-            toast({ title: 'Masked Input Active', description: `Simulating audio PIN input. Tones: ${result.maskedInput}` });
+            if (result.shouldMask) {
+                toast({ title: 'Masked Input Active', description: `Simulating audio PIN input. Tones: ${result.maskedInput}` });
+            } else {
+                toast({ title: 'Secure Environment', description: `PIN input is not masked.` });
+            }
             setTimeout(() => {
                 setIsProcessing(false);
                 setIsConfirming(false);
