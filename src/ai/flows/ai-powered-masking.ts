@@ -61,6 +61,10 @@ const maskSensitiveInputFlow = ai.defineFlow(
   },
   async input => {
     const {output} = await maskSensitiveInputPrompt(input);
+    // Ensure that maskedInput is always defined if shouldMask is false.
+    if (!output!.shouldMask) {
+        output!.maskedInput = '';
+    }
     return output!;
   }
 );
