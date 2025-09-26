@@ -22,7 +22,7 @@ const LoginPage: NextPage = () => {
             <div className="flex justify-center items-center mb-4">
                 <WalletMinimal className="h-12 w-12 text-primary" />
             </div>
-          <h1 className="text-4xl font-headline font-bold text-primary">Aura Finance</h1>
+          <h1 className="text-4xl font-headline font-bold text-primary">Vision Bank</h1>
           <p className="mt-2 text-muted-foreground">Secure banking for everyone.</p>
         </div>
         <Card className="shadow-2xl">

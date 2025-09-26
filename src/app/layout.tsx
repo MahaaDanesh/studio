@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: 'Aura Finance',
+  title: 'Vision Bank',
   description: 'Digital Banking for the Visually Impaired',
 };
 
